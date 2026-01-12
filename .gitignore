@@ -1,0 +1,43 @@
+# Environment files
+.env
+.env.*
+
+node_modules/
+
+# Expo
+.expo/
+.expo-shared/
+
+# Android APK / AAB outputs
+*.apk
+*.aab
+
+# React Native cache
+.watchmanconfig
+.npm/
+.pnpm-store/
+
+# TypeScript
+*.tsbuildinfo
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# Mac / Windows junk
+Thumbs.db
+desktop.ini
+
+# Metro bundler cache
+.metro-cache/
+
+# Flipper
+ios/Pods/Flipper*
+
+# React Native temp
+android/.gradle/
+android/app/.cxx/
+android/app/build/
+ios/build/
